@@ -1,0 +1,7 @@
+click>=8.0
+transformers>=4.36
+torch>=2.1
+aiohttp>=3.9
+beautifulsoup4>=4.12
+fastapi>=0.104
+rich>=13.0
